@@ -1,10 +1,22 @@
+<div align="center">
+
+<img src="assets/wintask.svg" alt="" width="96">
+
 # 📊 WinTask
 
-[![Rust](https://img.shields.io/badge/Rust-edi%C3%A7%C3%A3o_2024-orange?logo=rust)](https://www.rust-lang.org/pt-BR)
-[![Plataforma](https://img.shields.io/badge/plataforma-Windows%2010%2F11%20x64-blue)](https://github.com/1155dosilicon/wintask)
-[![Win32](https://img.shields.io/badge/UI-Win32%20%2B%20GDI%20%2B%20DWM%20%2B%20PDH-0078D6)](https://github.com/1155dosilicon/wintask)
+**Gerenciador de tarefas minimalista, nativo e 100% dark mode para Windows 10 e 11 (x64).**
 
-Gerenciador de tarefas minimalista, nativo e **100% dark mode** para **Windows 10 e 11 (x64)**, escrito em **Rust** sobre as APIs nativas do Windows (`Win32`, `GDI`, `DWM`, `PDH`, `DXGI` e `ntdll`), compilado como um único executável standalone — sem `.NET`, sem Electron e sem dependências externas pesadas.
+Escrito em Rust sobre Win32, GDI, DWM, PDH, DXGI e ntdll — um único executável standalone, sem `.NET`, sem Electron e sem dependências externas.
+
+[![Rust](https://img.shields.io/badge/Rust-edi%C3%A7%C3%A3o_2024-orange?logo=rust)](https://www.rust-lang.org/pt-BR)
+[![Plataforma](https://img.shields.io/badge/plataforma-Windows%2010%2F11%20x64-0078D6)](https://github.com/1155dosilicon/wintask)
+[![UI](https://img.shields.io/badge/UI-Win32%20%2B%20GDI%20%2B%20DWM-1f6feb)](https://github.com/1155dosilicon/wintask)
+
+[**✨ Funcionalidades**](#-funcionalidades) · [**🚀 Instalação**](#-instala%C3%A7%C3%A3o-e-compila%C3%A7%C3%A3o) · [**🧭 CLI**](#-uso-pela-linha-de-comando-cli)
+
+<img src="docs/img/desempenho.png" alt="WinTask — Aba Desempenho (CPU)" width="760">
+
+</div>
 
 ---
 
@@ -32,6 +44,11 @@ Gerenciador de tarefas minimalista, nativo e **100% dark mode** para **Windows 1
   - **Pausar / Retomar** (`Espaço`) com reancoragem automática dos *baselines* de taxa ao despausar (evitando picos falsos na primeira amostra).
   - Botão **Admin** para reabrir elevado via UAC quando necessário e suporte à substituição do `taskmgr.exe` (via IFEO) com foco automático em instância já aberta.
   - **Modo CLI:** `wintask.exe --snapshot` (também suporta `--new-instance`, `--version` e `--help`).
+
+<p align="center">
+  <img src="docs/img/gpu.png" alt="WinTask — Desempenho da GPU" width="49%">
+  <img src="docs/img/processos.png" alt="WinTask — Aba Processos" width="49%">
+</p>
 
 ---
 
