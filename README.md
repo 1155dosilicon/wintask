@@ -11,8 +11,9 @@ Escrito em Rust sobre Win32, GDI, DWM, PDH, DXGI e ntdll — um único executáv
 [![Rust](https://img.shields.io/badge/Rust-edi%C3%A7%C3%A3o_2024-orange?logo=rust)](https://www.rust-lang.org/pt-BR)
 [![Plataforma](https://img.shields.io/badge/plataforma-Windows%2010%2F11%20x64-0078D6)](https://github.com/1155dosilicon/wintask)
 [![UI](https://img.shields.io/badge/UI-Win32%20%2B%20GDI%20%2B%20DWM-1f6feb)](https://github.com/1155dosilicon/wintask)
+[![Release](https://img.shields.io/github/v/release/1155dosilicon/wintask?label=vers%C3%A3o&color=22c55e)](https://github.com/1155dosilicon/wintask/releases/latest)
 
-[**✨ Funcionalidades**](#-funcionalidades) · [**🚀 Instalação**](#-instala%C3%A7%C3%A3o-e-compila%C3%A7%C3%A3o) · [**🧭 CLI**](#-uso-pela-linha-de-comando-cli)
+[**⬇️ Baixar**](https://github.com/1155dosilicon/wintask/releases/latest) · [**✨ Funcionalidades**](#-funcionalidades) · [**🚀 Instalação**](#-instala%C3%A7%C3%A3o-e-compila%C3%A7%C3%A3o) · [**🧭 CLI**](#-uso-pela-linha-de-comando-cli)
 
 <img src="docs/img/desempenho.png" alt="WinTask — Aba Desempenho (CPU)" width="760">
 
@@ -61,6 +62,17 @@ Escrito em Rust sobre Win32, GDI, DWM, PDH, DXGI e ntdll — um único executáv
 
 ## 🚀 Instalação e Compilação
 
+### Baixar pronto (sem precisar do Rust)
+
+1. Baixe `wintask-<versão>-windows-x86_64.zip` na [página de Releases](https://github.com/1155dosilicon/wintask/releases/latest) e extraia para qualquer pasta.
+2. Dê dois cliques em **`Instalar.cmd`** — instala em `%LOCALAPPDATA%\Programs\wintask`, adiciona ao `PATH` do usuário, cria atalho no Menu Iniciar e registra em **Configurações → Aplicativos** (sem precisar de administrador).
+
+> **Só quer testar sem instalar?** Baixe apenas o **`wintask.exe`** portátil na mesma página de Releases e abra direto.
+>
+> Se o Windows SmartScreen mostrar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo** (ou clique direito no `.zip` → **Propriedades** → marque **Desbloquear** antes de extrair).
+
+Para desinstalar, vá em **Configurações → Aplicativos → WinTask → Desinstalar**, ou dê dois cliques em **`Desinstalar.cmd`** (restaura o `taskmgr.exe` automaticamente caso esteja substituído).
+
 ### Compilar do código-fonte
 
 ```powershell
@@ -69,11 +81,7 @@ cd wintask
 cargo build --release
 ```
 
-O executável standalone é gerado em `target\release\wintask.exe`.
-
-### Instalar localmente (PATH + Menu Iniciar)
-
-O script `instalar.ps1` instala o binário standalone em `%LOCALAPPDATA%\Programs\wintask\wintask.exe`, adiciona ao `PATH` do usuário e cria o atalho no Menu Iniciar:
+O executável standalone é gerado em `target\release\wintask.exe`. Para instalar a partir do repositório:
 
 ```powershell
 # Compila em release e instala localmente
