@@ -39,7 +39,7 @@ jobs:
           $pkg = "dist\wintask-$ver-windows-x86_64"
           New-Item -ItemType Directory -Path $pkg -Force | Out-Null
           Copy-Item 'target\release\wintask.exe' $pkg -Force
-          Copy-Item 'Instalar.cmd', 'Desinstalar.cmd', 'instalar.ps1', 'README.md' $pkg -Force
+          Copy-Item 'Instalar.cmd', 'Desinstalar.cmd', 'instalar.ps1', 'README.md', 'LICENSE' $pkg -Force
           Compress-Archive -Path "$pkg\*" -DestinationPath "dist\wintask-$ver-windows-x86_64.zip" -Force
           Copy-Item 'target\release\wintask.exe' 'dist\wintask.exe' -Force
           "VERSION=$ver" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8

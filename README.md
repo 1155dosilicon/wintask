@@ -189,3 +189,9 @@ cargo test
 # Lint rigoroso (incluindo unsafe_op_in_unsafe_fn e undocumented_unsafe_blocks)
 cargo clippy --all-targets
 ```
+
+---
+
+## ⚖️ Licença
+
+[GPL-3.0-or-later](LICENSE). Você pode usar, estudar, modificar e redistribuir; versões modificadas que forem distribuídas precisam continuar sob a GPL, com o código-fonte disponível.
